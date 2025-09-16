@@ -51,11 +51,11 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center space-x-2">
                 <Mail className="h-4 w-4 text-muted-foreground" />
-                <span className="text-sm text-muted-foreground">info@civicreport.gov</span>
+                <span className="text-sm text-muted-foreground">info@civicreport.gov.in</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Phone className="h-4 w-4 text-muted-foreground" />
-                <span className="text-sm text-muted-foreground">311 (Local Issues)</span>
+                <span className="text-sm text-muted-foreground">1800-180-0311 (Helpline)</span>
               </div>
             </div>
           </div>

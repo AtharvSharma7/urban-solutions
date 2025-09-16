@@ -33,38 +33,38 @@ const Contact = () => {
       icon: Phone,
       title: "Emergency Issues",
       description: "For urgent safety concerns",
-      contact: "911",
+      contact: "100 / 108",
       subtitle: "24/7 Emergency Services"
     },
     {
       icon: Phone,
       title: "Municipal Issues",
       description: "Non-emergency civic problems",
-      contact: "311",
-      subtitle: "7 AM - 7 PM, Monday-Friday"
+      contact: "1800-180-0311",
+      subtitle: "9 AM - 6 PM, Monday-Saturday"
     },
     {
       icon: Mail,
       title: "Email Support",
       description: "General inquiries and support",
-      contact: "info@civicreport.gov",
+      contact: "info@civicreport.gov.in",
       subtitle: "Response within 24 hours"
     },
     {
       icon: MapPin,
       title: "Visit Us",
-      description: "City Hall, Main Office",
-      contact: "123 Government Plaza",
-      subtitle: "8 AM - 5 PM, Monday-Friday"
+      description: "Municipal Corporation Office",
+      contact: "Block A, Civic Centre, Sector 1",
+      subtitle: "9 AM - 5 PM, Monday-Saturday"
     }
   ];
 
   const departments = [
-    { name: "Public Works", phone: "(555) 123-0001", email: "publicworks@city.gov" },
-    { name: "Waste Management", phone: "(555) 123-0002", email: "waste@city.gov" },
-    { name: "Electrical Services", phone: "(555) 123-0003", email: "electrical@city.gov" },
-    { name: "Parks & Recreation", phone: "(555) 123-0004", email: "parks@city.gov" },
-    { name: "Water & Sewer", phone: "(555) 123-0005", email: "water@city.gov" }
+    { name: "Public Works", phone: "+91-11-2345-6001", email: "publicworks@mcd.gov.in" },
+    { name: "Waste Management", phone: "+91-11-2345-6002", email: "swm@mcd.gov.in" },
+    { name: "Electrical Services", phone: "+91-11-2345-6003", email: "electrical@mcd.gov.in" },
+    { name: "Parks & Horticulture", phone: "+91-11-2345-6004", email: "parks@mcd.gov.in" },
+    { name: "Water & Sewerage", phone: "+91-11-2345-6005", email: "water@mcd.gov.in" }
   ];
 
   return (
@@ -206,15 +206,15 @@ const Contact = () => {
               <CardContent>
                 <div className="space-y-3">
                   <div className="flex justify-between">
-                    <span className="font-medium">Monday - Friday</span>
-                    <span className="text-muted-foreground">8:00 AM - 5:00 PM</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span className="font-medium">Saturday</span>
-                    <span className="text-muted-foreground">9:00 AM - 1:00 PM</span>
+                    <span className="font-medium">Monday - Saturday</span>
+                    <span className="text-muted-foreground">9:00 AM - 5:00 PM</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="font-medium">Sunday</span>
+                    <span className="text-muted-foreground">Closed</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span className="font-medium">Public Holidays</span>
                     <span className="text-muted-foreground">Closed</span>
                   </div>
                   <div className="border-t border-border pt-3 mt-4">
@@ -271,8 +271,8 @@ const Contact = () => {
             <div className="bg-gradient-to-br from-primary/10 to-success/10 rounded-lg h-64 flex items-center justify-center">
               <div className="text-center">
                 <MapPin className="h-12 w-12 text-primary mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-foreground mb-2">City Hall Main Office</h3>
-                <p className="text-muted-foreground mb-4">123 Government Plaza<br />Downtown, ST 12345</p>
+                <h3 className="text-xl font-semibold text-foreground mb-2">Municipal Corporation Office</h3>
+                <p className="text-muted-foreground mb-4">Block A, Civic Centre, Sector 1<br />New Delhi - 110001</p>
                 <Button variant="outline">
                   View on Google Maps
                 </Button>
